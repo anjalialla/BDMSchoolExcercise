@@ -1,6 +1,7 @@
 # SQL School Exercise Project
 
-This project contains SQL scripts and datasets used to clean, integrate, and analyze university-related data.
+This project contains SQL scripts and datasets used to clean, integrate, and analyze university-related data. 
+*The original course assignment instructions are not included in this repository.
 
 ## Project Structure
 
@@ -14,6 +15,8 @@ This project contains SQL scripts and datasets used to clean, integrate, and ana
 - FiveThirtyEight college fight songs dataset
 - Wall Street Journal / Kaggle college salary dataset
 - Additional normalized school data provided in class
+
+*The original course assignment instructions are not included in this repository.
 
 ## Tasks Completed
 
